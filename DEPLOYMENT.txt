@@ -1,0 +1,26 @@
+AUREA SALON | CODVION PROJECT
+Production package for GitHub Pages
+
+FINAL CUSTOM DOMAIN
+https://aureasalon.projects.codvion.org/
+
+GITHUB PAGES SETUP
+1. Extract this ZIP and upload its CONTENTS into the root of the GitHub repository.
+   Include hidden files such as .nojekyll. Do not upload a containing directory.
+2. In repository Settings > Pages, choose Deploy from a branch, select main (or the branch used for publishing), then / (root).
+3. Under Custom domain, enter aureasalon.projects.codvion.org and save.
+4. At your DNS provider, create a CNAME record for aureasalon.projects.codvion.org, pointing to your GitHub account or organization hostname, for example YOUR-GITHUB-USERNAME.github.io. Do not include a repository path or https:// in the DNS target.
+5. Verify ownership of the custom domain in GitHub if prompted, wait for DNS and HTTPS provisioning, then enable Enforce HTTPS.
+6. Verify the live domain, menu, image assets, and error page. Submit https://aureasalon.projects.codvion.org/sitemap.xml in Google Search Console once the custom domain is accessible. Verify the domain/property and request indexing for https://aureasalon.projects.codvion.org/.
+
+REDIRECTS
+The _redirects file requests a permanent HTTP 301 from /index.html to / on hosts that support this file (for example Cloudflare Pages). GitHub Pages does not execute _redirects rules. The included canonical-redirect.js provides a browser replacement from any explicit /index.html URL to its containing directory, while preserving query parameters and fragments. The HTML canonical always points to https://aureasalon.projects.codvion.org/.
+For a real server-side 301 on GitHub Pages, configure an exact path redirect /index.html to / using your hosting proxy or CDN. Do not redirect / to itself. If the old project URL was already published, configure its 301 on the old host.
+
+ERROR PAGES
+404.html is the custom error document GitHub Pages displays for missing paths. Its assets and Home button use root-relative paths so they work at deeply nested invalid URLs on the custom domain.
+503.html is a branded standalone maintenance page. GitHub Pages cannot be configured to serve that file with an HTTP 503 status during maintenance. To send a real 503 response and Retry-After header, configure an upstream server, CDN or edge function to serve its content at the affected paths. Do not redirect every page permanently during maintenance.
+Both error documents have a noindex robots meta and are excluded from the sitemap.
+
+SEO CHECKLIST
+The package includes consistent canonical, Open Graph and Twitter URLs, WebPage and CreativeWork JSON-LD, accessible image ALT descriptions, local compressed images, self-hosted WOFF2 fonts, local GSAP and Lenis, responsive CSS, root robots.txt, one canonical sitemap entry with image sitemap URLs, CNAME, and .nojekyll. The placeholder business details were removed because this is a portfolio concept. Booking is a demo; it does not submit or store data. Google indexing and ranking depend on actual hosting and cannot be guaranteed. Test live URLs and HTTP statuses after deployment.

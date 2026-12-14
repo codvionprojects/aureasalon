@@ -1,0 +1,3 @@
+# Supported by Cloudflare Pages and compatible static hosts.
+# GitHub Pages uses the browser fallback in assets/js/canonical-redirect.js.
+/index.html / 301

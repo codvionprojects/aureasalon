@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aureasalon.projects.codvion.org/sitemap.xml

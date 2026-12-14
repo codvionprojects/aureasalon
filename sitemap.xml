@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://aureasalon.projects.codvion.org/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <image:image>
+      <image:loc>https://aureasalon.projects.codvion.org/assets/images/bridal-hair-updo.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://aureasalon.projects.codvion.org/assets/images/brunette-blowout.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://aureasalon.projects.codvion.org/assets/images/copper-hair-colour.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://aureasalon.projects.codvion.org/assets/images/french-bob.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://aureasalon.projects.codvion.org/assets/images/honey-balayage.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://aureasalon.projects.codvion.org/assets/images/low-chignon.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://aureasalon.projects.codvion.org/assets/images/natural-curls.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://aureasalon.projects.codvion.org/assets/images/salon-interior.webp</image:loc>
+    </image:image>
+  </url>
+</urlset>
